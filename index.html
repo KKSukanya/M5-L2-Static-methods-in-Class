@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Class Static Methods</h2>
+
+<p>A static method is created using the <b>static</b> keyword.</p>
+<p>Static methods are called using the class name (not the object name).</p>
+
+<p id="hello"></p>
+<p id="hi"></p>
+<p id="welcome"></p>
+
+<script>
+// Create Student class
+class Student {
+  constructor(name) {
+    this.studentName = name;
+  }
+
+  // Static method
+  static hello() {
+    return "Hello!!";
+  }
+
+  // Static method with parameter
+  static welcome(x) {
+    return "Welcome " + x.studentName;
+  }
+
+  // Normal method
+  hi() {
+    return "Hi " + this.studentName;
+  }
+}
+
+// Create object
+const myname = new Student("Carol");
+
+// Display outputs
+document.getElementById("hello").innerHTML = Student.hello();
+document.getElementById("hi").innerHTML = myname.hi();
+document.getElementById("welcome").innerHTML = Student.welcome(myname);
+
+</script>
+
+</body>
+</html>
